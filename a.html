@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jungle</title>
+    <style>
+        body{position: relative;}
+        .safari-slide{height: 200px;text-align: center; padding-top: 75px; font-size: 1.8rem; color: white;}
+        .slidejungle {background: darkgreen;}
+        .slide-animal{ background: red;}
+        .slide-trees {background: rgb(50, 173, 50);}
+        .section{padding: 70px 20px; min-height: 300px;}
+        #jungle {background: lightgreen;}
+        #animals{background: lightpink;}
+        #trees{background: lightskyblue;}
+
+    </style>
+</head>
+<body>
+    <div id="safariCarousel" class="carousel slide" data-ride="carousel">
+        <ol>
+            <li data-target ="#safariCarousel" data-slide-to="0" class= "active"></li>
+            <li data-target="#safariCarousel" data-slide-to="1"></li>
+            <li data-target="#safariCarousel" data-slide-to="2"></li>
+        </ol>
+       </ol>
+        <div class="carousel-inner">
+            <div class="carousel-item active safari-slide slide-jungle">Time to explore the jungle</div>
+             <div class="carousel-item  safari-slide slide-animals">See animals</div>
+              <div class="carousel-item  safari-slide slide-trees">See trees</div>
+
+        </div>
+        <a class="carousel-control-prev" href="#safariCarousel" data-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </a>
+         <a class="carousel-control-next" href="#safariCarousel" data-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </a>
+    </div>
+      <nav id="safariNav" class="navbar navbar-expand-sm navbar-dark bg-dark sticky-top">
+        <span class="navbar-brand">Safari Guide</span>
+        <ul class="navbar-nav">
+         <li class="nav-item"><a class="nav-link" href="#jungle">Jungle</a></li>
+         <li class="nav-item"><a class="nav-link" href="#animals">Animals</a></li>
+         <li class="nav-item"><a class="nav-link" href="#Trees">Trees</a></li>
+        </ul>
+    </nav>
+    <div class="container">
+        <div id="jungle" class="section">
+            <h2>Jungle</h2>
+            <p>A jungle is a dense, tangled tropical forest filled with closely packed vegetation and abundant wildlife, often making movement difficult and creating an environment rich in biodiversity.  <br><br>
+
+            A jungle typically features thick undergrowth, humid conditions, and lush plant life, forming an ecosystem where trees, vines, and shrubs grow tightly together. This dense vegetation distinguishes jungles from rainforests, which often have more open understoreys. Jungles are commonly found in tropical regions around the world and are known for their vibrant wildlife and challenging terrain.</p>
+            
+        </div>
+        <div id="animals" class="section">
+            <h3>Animals</h3>
+            <p>Jungle animals thrive in dense, humid forests filled with tangled vegetation, where species ranging from powerful predators like tigers and jaguars to agile primates such as chimpanzees and gorillas coexist in a highly competitive ecosystem. <br><br>
+
+           Jungle environments are known for thick undergrowth, warm temperatures, and high biodiversity, creating a habitat where animals must adapt to limited visibility, complex terrain, and intense competition for food and space. Many mammals—such as tigers, gorillas, jaguars, and elephants—navigate the forest floor or lower canopy, relying on strength, stealth, or social behavior to survive. Birds like toucans and macaws brighten the upper canopy with their vivid colors, while reptiles including pythons and crocodiles lurk in shaded areas or waterways. <br><br>
+
+           Primates are especially common in jungles; species such as bonobos, chimpanzees, and spider monkeys use climbing adaptations like prehensile tails or strong limbs to move through dense foliage. These animals often play key ecological roles, including seed dispersal and maintaining food webs. Insects, amphibians, and small mammals also contribute to the jungle’s complexity, forming the base of intricate food chains that support larger predators. </p>
+        </div>
+        <div id="trees" class="section">
+            <h3>Trees</h3>
+            <p>Jungle trees form a dense, multi‑layered canopy where towering emergent giants rise above a tightly interwoven roof of foliage, while shade‑tolerant understory species thrive below in humid, low‑light conditions. <br><br>
+
+            Jungle trees grow in tropical regions with year‑round warmth, high humidity, and heavy rainfall, creating an environment where vegetation competes intensely for sunlight. The forest is typically structured into emergent, canopy, understory, and forest floor layers, each hosting different types of trees adapted to varying light levels. Many jungle trees develop buttress roots for stability in shallow soils and drip‑tip leaves that shed water efficiently. Species diversity is extremely high—often dozens of tree species per acre—including iconic trees such as kapok, Brazil nut, and various palms.</p>
+        </div>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+
+</body>
+</html>
